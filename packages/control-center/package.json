@@ -13,13 +13,13 @@
     "@faderlight/osc": "0.0.0",
     "@faderlight/render": "0.0.0",
     "@faderlight/totalmix": "0.0.0",
-    "preact": "11.2.0",
-    "ws": "8.22.1"
+    "preact": "11.3.0",
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@faderlight/simulator": "0.0.0",
     "@rollup/plugin-node-resolve": "16.0.3",
     "@types/ws": "8.18.2",
-    "rollup": "4.68.0"
+    "rollup": "4.70.0"
   }
 }
